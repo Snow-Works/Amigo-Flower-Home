@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Cart</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+  </head>
+
+  <style>
+
+    /* cart responsiveness for small devices */
+
+    @media (max-width: 600px) {
+      .header {
+        background: none;
+      }
+    }
+  </style>
+
+  <body>
+    <div class="header">
+      <div class="container">
+        <div class="navbar">
+          <div class="logo">
+            <a href="index.html"
+              ><img
+                src="images/amigo original logo.png"
+                width="120px"
+                height="120px"
+            /></a>
+          </div>
+          <nav>
+            <ul id="menuItems">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="signin.html">Sign In</a></li>
+              <li><a href="account.html">Log Out</a></li>
+            </ul>
+          </nav>
+          <a href="cart.html"
+            ><i
+              class="fa-brands fa-menu"
+              class="menu-icon"
+              onclick="menutoggle()"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+
+    <header class="top-bar">
+      <h1>Your Cart</h1>
+      <a href="products.html" class="cart-link">⬅ Continue Shopping</a>
+    </header>
+
+    <section class="cart-container">
+      <table class="cart-table">
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Total</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="cart-items">
+          <!-- i used javascript to inject the JS Items for the table -->
+        </tbody>
+      </table>
+
+      <div class="cart-summary">
+        <h2>Cart Summary</h2>
+        <p id="grand-total">$0</p>
+        <button class="checkout-btn">Proceed to Checkout</button>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

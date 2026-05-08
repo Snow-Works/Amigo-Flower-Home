@@ -1,0 +1,75 @@
+.contact-container {
+        background: linear-gradient(to right, rgba(200, 248, 192, 0), rgba(188, 252, 188, 0.008));
+        margin:5px;
+        padding:1px;
+        border-radius: 12px;
+        
+    }
+
+
+h2 {
+    color:rgb(5, 96, 5);
+    }
+.contact-text {
+    text-align: center;
+    margin: 45px;
+    padding: 0px;
+    
+    }
+
+.contact-details {
+    justify-content: center;
+    text-align: center;
+    justify-content: space-between;
+    gap: 60px;
+    }
+
+.contact-details p {
+    display:block;
+    text-align: center;
+    padding: 15px;
+    }
+
+.contact-details p:hover{
+    color:#000;
+    text-decoration:underline;
+    text-shadow:#052404bc;
+    transform:skewX(3s);
+
+    }
+
+.teli {
+    font-size: 1.2rem;
+    text-decoration: none;
+    }
+
+.teli:hover{
+    color:#000;
+    text-decoration:underline;
+    text-shadow:#0000;
+    transform:skewX(3s); 
+    }
+
+
+    
+    /* RESPONSIVENESS FOR  MOBILE IN ABOUT  */
+
+
+@media (max-width: 600px) {
+    .header {
+        background: none;
+    }
+
+    .contact-container{
+        margin: 10px;
+        padding: 10px;
+        line-height: 100px;
+        letter-spacing: 0.4px;
+        background: linear-gradient(to right, rgba(200, 248, 192, 0), rgba(188, 252, 188, 0.008));
+        margin:5px;
+        padding:1px;
+        border-radius: 12px;
+        
+    } 
+    }
+

@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet" />
+
+    <link
+      rel="icon"
+      href="images/amigo logo 2.png"
+      type="image/x-icon"
+      size="16x16 32x32" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+
+    <style>
+      /* ── RESET ─────────────────────────────────── */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: "Lato", sans-serif;
+        background-color: #c7edd3;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+
+      /* ── CARD CONTAINER ────────────────────────── */
+      .account-container {
+        background: linear-gradient(325deg, #7af997, #34af34);
+        width: 100%;
+        max-width: 480px;
+        height: auto;
+        margin: 0 auto;
+        border-radius: 25px;
+        padding: 40px 50px;
+      }
+
+      /* ── AVATAR ────────────────────────────────── */
+      .account-header {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+      }
+
+      .circular {
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.45);
+        display: block;
+      }
+
+      /* ── HEADING ───────────────────────────────── */
+      .account-text {
+        text-align: center;
+        margin-bottom: 24px;
+      }
+
+      .account-text h3 {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: #1a1a1a;
+      }
+
+      /* ── FORM ──────────────────────────────────── */
+      .divform form {
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        width: 100%;
+      }
+
+      .divform input {
+        width: 100%;
+        padding: 14px 18px;
+        border: none;
+        border-radius: 30px;
+        font-size: 0.95rem;
+        font-family: "Lato", sans-serif;
+        outline: none;
+        background: #fff;
+        color: #333;
+      }
+
+      .divform input::placeholder {
+        color: #aaa;
+      }
+
+      /* ── BUTTON ────────────────────────────────── */
+      .account-choice {
+        margin-top: 22px;
+      }
+
+      .account-btn {
+        display: block; /* block so width: 100% works reliably */
+        width: 100%;
+        padding: 13px;
+        background-color: #1a5c1a;
+        color: #fff;
+        text-decoration: none;
+        border-radius: 30px;
+        font-size: 1rem;
+        font-weight: 700;
+        text-align: center;
+        font-family: "Lato", sans-serif;
+        transition: background 0.2s;
+      }
+
+      .account-btn:hover {
+        background-color: #0f3d0f;
+      }
+
+      /*SOCIAL ICONS */
+
+      .social-icon {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 24px;
+        flex-wrap: wrap;
+      }
+
+      .social-icon a {
+        text-decoration: none;
+        background-color: rgba(0, 0, 0, 0.75);
+        color: #fff;
+        border-radius: 50%;
+        width: 38px;
+        height: 38px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1rem;
+        transition: background 0.2s;
+        flex-shrink: 0;
+      }
+
+      .social-icon a:hover {
+        background-color: #0f3d0f;
+      }
+
+
+      /* RESPONSIVENESS FOR TABLET (≤768px) */
+
+      @media (max-width: 768px) {
+        .account-container {
+          padding: 32px 32px;
+          border-radius: 20px;
+        }
+
+        .account-text h3 {
+          font-size: 1.6rem;
+        }
+      }
+
+
+      /* RESPONSIVENESS FOR MOBILE (≤480px)  */
+
+
+      @media (max-width: 480px) {
+        .account-container {
+          padding: 28px 20px;
+          border-radius: 15px;
+        }
+
+        .account-text h3 {
+          font-size: 1.4rem;
+        }
+
+        .circular {
+          width: 70px;
+          height: 70px;
+        }
+
+        .divform input {
+          padding: 12px 16px;
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+
+  </head>
+
+  
+  <body>
+    <section>
+      <div class="account-container">
+        <div class="account-header">
+          <span class="circular"></span>
+        </div>
+
+        <div class="account-text">
+          <h3>Sign In</h3>
+        </div>
+
+        <div class="divform">
+          <form>
+            <input type="text" placeholder="First Name" />
+            <input type="text" placeholder="Surname" />
+            <input type="text" placeholder="Other Name" />
+            <input type="number" placeholder="Phone Number" />
+            <input type="email" placeholder="E-mail" />
+            <input type="password" placeholder="Password" />
+          </form>
+        </div>
+
+        <div class="account-choice">
+          <a href="index.html" class="account-btn">Sign In</a>
+        </div>
+
+        <div class="social-icon">
+          <a href="https://www.facebook.com" aria-label="Facebook"
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
+          <a href="https://www.instagram.com" aria-label="Instagram"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/snow-works-8a17412a6"
+            aria-label="LinkedIn"
+            ><i class="fa-brands fa-linkedin"></i
+          ></a>
+          <a href="https://www.youtube.com" aria-label="YouTube"
+            ><i class="fa-brands fa-youtube"></i
+          ></a>
+          <a href="https://www.whatsapp.com" aria-label="WhatsApp"
+            ><i class="fa-brands fa-whatsapp"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
