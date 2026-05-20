@@ -110,6 +110,11 @@ h1 span {
   padding-right: 25px;
 }
 
+.small-container a {
+  text-decoration: none;
+
+}
+
 
 
 .row {
@@ -714,8 +719,9 @@ nav ul li {
 
 .footer-container a{
   text-decoration: none;
-  color:#063216;
+  color:#dbf5e4;
 }
+
 
 .footer-container a:hover{
   letter-spacing: 1px;
@@ -815,7 +821,7 @@ nav ul li {
 
   .footer-container a{
   text-decoration: none;
-  color:#063216;
+  color:#e7ffef;
 }
 
 .footer-container a:hover{
@@ -836,7 +842,7 @@ nav ul li {
 
   .footer-container a{
   text-decoration: none;
-  color:#063216;
+  color:#e4fbed;
 }
 
 .footer-container a:hover{
@@ -1000,7 +1006,7 @@ nav ul li {
 
   .footer-container a{
   text-decoration: none;
-  color:#063216;
+  color:#def8e7;
 }
 
 .footer-container a:hover{
@@ -1061,7 +1067,7 @@ nav ul li {
 
   .footer-container a{
   text-decoration: none;
-  color:#063216;
+  color:#d5edde;
 }
 
 .footer-container a:hover{
@@ -1111,13 +1117,14 @@ nav ul li {
 
   .footer-container a{
   text-decoration: none;
-  color:#063216;
+  color:#f7fffa;
 }
 
 .footer-container a:hover{
   letter-spacing: 1px;
   color:#1d6c1d;
   text-decoration: none;
+  
   
 
 }
@@ -1216,7 +1223,7 @@ nav ul li {
 
   .footer-container a{
   text-decoration: none;
-  color:#063216;
+  color:#e7fcef;
 }
 
 .footer-container a:hover{
@@ -1308,7 +1315,7 @@ color: rgb(146, 126, 14);;
 
   .footer-container a{
   text-decoration: none;
-  color:#063216;
+  color:#ecfff3;
 }
 
 .footer-container a:hover{
@@ -1409,7 +1416,7 @@ color: rgb(146, 126, 14);;
 
   .footer-container a{
   text-decoration: none;
-  color:#063216;
+  color:#ecfbf1;
 }
 
 .footer-container a:hover{
@@ -1455,7 +1462,7 @@ color: rgb(146, 126, 14);;
 
   .footer-container a{
   text-decoration: none;
-  color:#063216;
+  color:#ddf1e5;
 }
 
 .footer-container a:hover{
