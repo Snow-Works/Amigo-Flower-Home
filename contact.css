@@ -1,4 +1,15 @@
- .contact-container {
+body {
+  scroll-behavior: smooth;
+}
+
+
+html{
+  scroll-behavior: smooth;
+}
+
+
+
+.contact-container {
         background:none;
         margin:5px;
         padding:1px;

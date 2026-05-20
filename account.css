@@ -1,6 +1,13 @@
 body {
-  background:  #fdfffe;;
+  background:  #fdfffe;
+  scroll-behavior: smooth;
 }
+
+
+html{
+  scroll-behavior: smooth;
+}
+
 
 h3 {
   color: black;

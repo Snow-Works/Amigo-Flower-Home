@@ -5,6 +5,13 @@
   box-sizing: border-box;
 }
 
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
 body {
   font-family: "Lato", sans-serif;
   font-style: normal;
@@ -13,6 +20,8 @@ body {
   padding: 20px;
   line-height: 1.6;
   max-width: 100%;
+  scroll-behavior: smooth;
+
 }
 
 .navbar {
